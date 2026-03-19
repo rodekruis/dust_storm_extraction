@@ -1,0 +1,11 @@
+# CSV files
+*.csv
+**/*.csv
+
+# TXT text files
+*.txt
+**/*.txt
+
+# Zip files
+*.tar.gz
+**/*.tar.gz
